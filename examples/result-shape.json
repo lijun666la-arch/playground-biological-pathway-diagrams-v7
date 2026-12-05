@@ -1,0 +1,23 @@
+{
+  "case_id": "SYNTHETIC-PATHWAY-LOCAL",
+  "status": "complete",
+  "editable_source": {
+    "path": "final.svg",
+    "format": "SVG",
+    "baseline": "baseline.svg",
+    "edit_record": "edit-record.json"
+  },
+  "export_artifact": [
+    {"path": "final.png", "width_px": 1920, "height_px": 1440, "effective_dpi": 192},
+    {"path": "final.pdf", "width_pt": 720, "height_pt": 540}
+  ],
+  "content_map": {
+    "baseline": "Embedded SVG metadata lists source locators for all nodes, edges, compartments and membrane.",
+    "edit": {"id": "response-label", "shown": "Output U", "source": "fictional-source.md §3"}
+  },
+  "compliance_checks": {
+    "geometry_and_renderer": "final.export.json",
+    "protected_bytes": "edit-record.json"
+  },
+  "exceptions": []
+}

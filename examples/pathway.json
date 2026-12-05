@@ -1,0 +1,27 @@
+{
+  "title": "Signal routing across two compartments",
+  "subtitle": "Fictional example for checking diagram, evidence and edit behavior",
+  "width": 960,
+  "height": 720,
+  "compartments": [
+    {"id":"outside","label":"Extracellular space","box":[36,76,888,154],"source":{"file":"fictional-source.md","locator":"§1"}},
+    {"id":"inside","label":"Cytoplasm","box":[36,232,888,400],"label_at":[280,256],"source":{"file":"fictional-source.md","locator":"§1"}}
+  ],
+  "membranes": [
+    {"id":"boundary","label":"Membrane","points":[[36,231],[924,231]],"source":{"file":"fictional-source.md","locator":"§1"}}
+  ],
+  "nodes": [
+    {"id":"signal","label":"Signal S","kind":"molecule","box":[111,116,152,56],"compartment":"outside","source":{"file":"fictional-source.md","locator":"§1"}},
+    {"id":"receptor","label":"Receptor R","kind":"protein","box":[111,203,152,56],"membrane":"boundary","source":{"file":"fictional-source.md","locator":"§1"}},
+    {"id":"switch","label":"Switch T","kind":"protein","box":[111,363,152,56],"compartment":"inside","source":{"file":"fictional-source.md","locator":"§2"}},
+    {"id":"modified","label":"Modified T","kind":"state","box":[422,363,152,56],"compartment":"inside","source":{"file":"fictional-source.md","locator":"§2"}},
+    {"id":"response","label":"Response U","kind":"process","box":[722,363,152,56],"compartment":"inside","source":{"file":"fictional-source.md","locator":"§2"}}
+  ],
+  "edges": [
+    {"id":"sr","from":"signal","to":"receptor","type":"binding","source":{"file":"fictional-source.md","locator":"§1"}},
+    {"id":"rt","from":"receptor","to":"switch","type":"activation","source":{"file":"fictional-source.md","locator":"§2"}},
+    {"id":"tt","from":"switch","to":"modified","type":"modification","label":"State change","source":{"file":"fictional-source.md","locator":"§2"}},
+    {"id":"tu","from":"modified","to":"response","type":"activation","source":{"file":"fictional-source.md","locator":"§2"}},
+    {"id":"ur","from":"response","to":"receptor","type":"inhibition","certainty":"proposed","label":"Feedback","label_at":[500,535],"via":[[798,548],[75,548],[75,268]],"source":{"file":"fictional-source.md","locator":"§3"}}
+  ]
+}

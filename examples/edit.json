@@ -1,0 +1,3 @@
+[
+  {"id":"response-label","field":"text","before":"Response U","after":"Output U","source":{"file":"fictional-source.md","locator":"§3"}}
+]
